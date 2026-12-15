@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.sqlite*
+*.log
+*credentials*
+*token*
+.wechat2dot/
+status.json
+chatgpt-login.json
+config.toml
+state/
+
+*.before-*
